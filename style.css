@@ -1,0 +1,84 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #78033f;
+    color: #fdbdeb;
+    background-image: url("fundo.png");
+    text-align: center;
+}
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #78033f;
+}
+.subtitulo, .rodape {
+    color: #e387ad;
+}
+.formulario {
+    background: #78033f;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+label {
+    display: block;
+    margin: 15px 0 5px;
+}
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+input, select {
+    background: #fad9f7;
+    color: #ffc3f9;
+    border: 1px solid #ffc3f9;
+}
+button {
+    margin-top: 20px;
+    background: #deffb4;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background: #9df1af;
+}
+/* Tabela styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+th, td {
+    padding: 10px 5px;
+    border-bottom: 1px solid #e387ad;
+    text-align: left;
+}
+th {
+    color: #39ff88;
+}
+.botao {
+    display: block;
+    margin-top: 20px;
+    padding: 12px;
+    background: #9fffb3;
+    color: #10121a;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+h2 {
+     font-family: 'Times New Roman', Times, serif;
+     color: #78033f;
+}
+.box {
+    
+    background: #e387ad;
+    width: 800px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(44, 28, 43, 0.3);
+    
+}

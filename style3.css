@@ -1,0 +1,47 @@
+body {
+    font-family: Playfair-Display-Script;
+    background: #78033f;
+    padding-top: 20px;
+}
+button, .btn {
+    padding: 10px;
+    background: #78033f;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+}
+title {
+    text-align: center;
+}
+.box {
+    background: #fdbdeb;
+    width: 380px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(44, 28, 43, 0.3);
+}
+.imagem {
+    border-radius: 15px;
+    text-align: center
+}
+.cadastro {
+    text-align: center;
+}
+h1 {
+    text-align: center;
+    color: rgb(83, 55, 83);
+}
+p {
+    color: #fdbdeb;
+}
+.box2{
+    background: #e387ad;
+    width: 200px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(44, 28, 43, 0.3);
+}

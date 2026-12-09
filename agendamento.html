@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annelo Nails </title>
+    <link rel="stylesheet" href="style0.css">
+</head>
+<body>
+    <div class="box">
+        <div class="img">
+    <img src="decora2.png"Logo" width="270" style="border-radius: 15px;">
+        <img src="logo.png"Logo" width="300" style="border-radius: 15px;">
+        <img src="decora2.png"Logo" width="270" style="border-radius: 15px;">
+    </div>
+<h1>=> Monte seu Serviço de Unhas 💅</h1>
+<form action="pedido.php" method="POST" align="left">
+    <h3>1. Tipo de Serviço:</h3>
+    <label>Esmaltação Simples (R$ 45) <input type="radio" name="tipo_servico" value="Esmaltacao Simples" checked></label><br>
+    <label>Esmaltação em Gel (R$ 85) <input type="radio" name="tipo_servico" value="Esmaltacao em Gel"></label><br>
+    <label>Alongamento em Gel (R$ 150) <input type="radio" name="tipo_servico" value="Alongamento em Gel"></label><br>
+    <label>Alongamento em Fibra (R$ 165) <input type="radio" name="tipo_servico" value="Alongamento em Fibra"></label>
+    <h3>2. Formato das Unhas:</h3>
+    <label>Amendoada <input type="checkbox" name="formato[]" value="Amendoada"></label><br>
+    <label>Quadrada <input type="checkbox" name="formato[]" value="Quadrada"></label><br>
+    <label>Bailarina <input type="checkbox" name="formato[]" value="Bailarina"></label><br>
+    <label>Stiletto <input type="checkbox" name="formato[]" value="Stiletto"></label>
+    <h3>3. Aplicações e Detalhes (1 -> +R$5):</h3>
+    <label>Nenhum <input type="checkbox" name="aplicacoes" value="Nenhum"></label><br>
+    <label>Francesinha <input type="checkbox" name="aplicacoes" value="Francesinha"></label><br>
+    <label>Pedrarias <input type="checkbox" name="aplicacoes" value="Pedrarias"></label><br>
+    <label>Efeito Cromado <input type="checkbox" name="aplicacoes" value="Cromado"></label><br>
+    <label>Unha Encapsulada <input type="checkbox" name="aplicacoes" value="Encapsulada"></label>
+    <h3>4. Cuidados Extras:</h3>
+    <select name="cuidados_extras">
+        <option value="Nenhum">Nenhum</option>
+        <option value="SpaMaos">Spa das Mãos (R$ 45)</option>
+        <option value="Hidratacao">Hidratação Profunda (R$ 25)</option>
+        <option value="RemocaoGel">Remoção de Gel (R$ 40)</option>
+        <option value="RemocaoFibra">Remoção de Fibra (R$ 45)</option>
+        <option value="CuticulagemExtra">Cuticulagem Profunda (R$ 20)</option>
+        <option value="Fortalecimento">Base Fortalecedora (R$ 30)</option>
+    </select>
+    <h3>5. Adicione Desconto!</h3>
+    <input type="text" name="cupom" placeholder="ANNELO10">
+    <button type="submit">Calcular Total</button>
+</form>
